@@ -1,0 +1,222 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  font-family: 'Segoe UI', Roboto, system-ui, sans-serif;
+}
+body {
+  background: #f5f7fc;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  margin: 0;
+}
+.app {
+  max-width: 500px;
+  width: 100%;
+  background: white;
+  border-radius: 32px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+  overflow: hidden;
+  padding: 20px 20px 24px;
+}
+h1 {
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: #0f172a;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 4px;
+}
+h1 span {
+  background: #e11d48;
+  color: white;
+  font-size: 0.8rem;
+  padding: 4px 10px;
+  border-radius: 30px;
+}
+.sub {
+  color: #64748b;
+  margin-bottom: 20px;
+  font-size: 0.95rem;
+}
+.nav {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+.nav-btn {
+  flex: 1;
+  background: #f1f5f9;
+  border: none;
+  padding: 12px 0;
+  border-radius: 40px;
+  font-weight: 600;
+  color: #334155;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.nav-btn.active {
+  background: #0f172a;
+  color: white;
+}
+.screen {
+  display: none;
+}
+.screen.active {
+  display: block;
+}
+.card-container {
+  min-height: 360px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin: 8px 0 20px;
+}
+.flashcard {
+  width: 100%;
+  background: #ffffff;
+  border: 2px solid #e2e8f0;
+  border-radius: 32px;
+  padding: 40px 20px;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.02);
+  transition: transform 0.2s;
+}
+.word-es {
+  font-size: 3.5rem;
+  font-weight: 700;
+  color: #0f172a;
+  line-height: 1.2;
+  margin-bottom: 16px;
+}
+.word-pl {
+  font-size: 1.8rem;
+  color: #475569;
+  opacity: 0.9;
+}
+.gesture-hint {
+  display: flex;
+  justify-content: space-around;
+  margin: 24px 0 10px;
+  color: #64748b;
+  font-weight: 500;
+}
+.gesture-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+.gesture-icon {
+  width: 48px;
+  height: 48px;
+  background: #f8fafc;
+  border-radius: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  border: 1px solid #cbd5e1;
+}
+.action-buttons {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  margin: 16px 0 8px;
+}
+.action-btn {
+  flex: 1;
+  padding: 14px 0;
+  border-radius: 60px;
+  border: none;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  background: #f1f5f9;
+  color: #1e293b;
+}
+.action-btn.again { background: #fee2e2; color: #b91c1c; }
+.action-btn.hard { background: #fef9c3; color: #854d0e; }
+.action-btn.good { background: #dcfce7; color: #166534; }
+.progress-info {
+  text-align: center;
+  color: #475569;
+  font-size: 0.9rem;
+  margin-top: 8px;
+}
+.stats-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+.stat-card {
+  background: #f8fafc;
+  padding: 16px;
+  border-radius: 20px;
+}
+.stat-value {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #0f172a;
+}
+.stat-label {
+  color: #64748b;
+  font-size: 0.9rem;
+}
+.calendar {
+  margin-top: 16px;
+}
+.weekdays {
+  display: grid;
+  grid-template-columns: repeat(7,1fr);
+  text-align: center;
+  color: #64748b;
+  font-weight: 500;
+  margin-bottom: 4px;
+}
+.days-grid {
+  display: grid;
+  grid-template-columns: repeat(7,1fr);
+  gap: 4px;
+}
+.day-cell {
+  aspect-ratio: 1/1;
+  background: #f1f5f9;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 500;
+  font-size: 0.8rem;
+}
+.day-cell.studied {
+  background: #bbf7d0;
+  color: #166534;
+}
+.day-cell.many {
+  background: #86efac;
+}
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  background: #f8fafc;
+  padding: 12px 16px;
+  border-radius: 20px;
+  margin: 10px 0;
+}
+.reset-btn {
+  margin-top: 20px;
+  background: none;
+  border: 1px solid #cbd5e1;
+  padding: 10px 16px;
+  border-radius: 40px;
+  color: #64748b;
+  font-weight: 500;
+  width: 100%;
+  cursor: pointer;
+}

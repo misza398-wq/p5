@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <title>🇪🇸 Hiszpański – Inteligentne powtórki</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="app">
+    <h1>
+      🇪🇸 Español <span>powtórki</span>
+    </h1>
+    <div class="sub">Ucz się gestami • A1 → C1</div>
+
+    <!-- Nawigacja -->
+    <div class="nav">
+      <button class="nav-btn active" data-screen="learn">📚 Nauka</button>
+      <button class="nav-btn" data-screen="stats">📊 Statystyki</button>
+    </div>
+
+    <!-- Ekran nauki -->
+    <div id="learnScreen" class="screen active">
+      <div class="progress-info" id="progressText"></div>
+      <div class="card-container">
+        <div class="flashcard" id="flashcard">
+          <div class="word-es" id="wordEs">¡Hola!</div>
+          <div class="word-pl" id="wordPl">Cześć</div>
+        </div>
+      </div>
+
+      <!-- Podpowiedzi gestów (na urządzenia mobilne) -->
+      <div class="gesture-hint">
+        <div class="gesture-item"><span class="gesture-icon">⬅️</span>umiem</div>
+        <div class="gesture-item"><span class="gesture-icon">⬇️</span>kojarzę</div>
+        <div class="gesture-item"><span class="gesture-icon">➡️</span>nie umiem</div>
+      </div>
+
+      <!-- Przyciski alternatywne (dla desktopu) -->
+      <div class="action-buttons">
+        <button class="action-btn good" id="btnKnow">👍 Umiem</button>
+        <button class="action-btn hard" id="btnHint">🤔 Kojarzę</button>
+        <button class="action-btn again" id="btnDontKnow">👎 Nie umiem</button>
+      </div>
+
+      <div class="progress-info" id="sessionStats">Sesja: 0/0 słówek</div>
+    </div>
+
+    <!-- Ekran statystyk -->
+    <div id="statsScreen" class="screen">
+      <div class="stats-grid">
+        <div class="stat-card">
+          <div class="stat-value" id="statLearnedToday">0</div>
+          <div class="stat-label">dziś poznane</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-value" id="statKnownTotal">0</div>
+          <div class="stat-label">umiem łącznie</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-value" id="statTimeToday">0 min</div>
+          <div class="stat-label">czas dziś</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-value" id="statStreak">0</div>
+          <div class="stat-label">dni pod rząd</div>
+        </div>
+      </div>
+
+      <div class="calendar">
+        <div class="weekdays">
+          <span>Pn</span><span>Wt</span><span>Śr</span><span>Cz</span><span>Pt</span><span>Sb</span><span>Nd</span>
+        </div>
+        <div class="days-grid" id="calendarGrid"></div>
+      </div>
+
+      <div class="summary-row">
+        <span>📆 Ten tydzień</span>
+        <span id="weeklySummary">0 słów</span>
+      </div>
+      <div class="summary-row">
+        <span>📅 Ten miesiąc</span>
+        <span id="monthlySummary">0 słów</span>
+      </div>
+
+      <button class="reset-btn" id="resetProgress">⟲ Resetuj postęp</button>
+    </div>
+  </div>
+
+  <!-- Dane słówek – bez zmian, wczytujemy z zewnętrznych plików -->
+  <script src="js/data/slowkaA1.js"></script>
+  <script src="js/data/slowkaA2.js"></script>
+  <script src="js/data/slowkaB1.js"></script>
+  <script src="js/data/slowkaB2.js"></script>
+  <script src="js/data/slowkaC1.js"></script>
+  <script src="js/data/wzrotyA1.js"></script>
+  <script src="js/data/wzrotyA2.js"></script>
+  <script src="js/data/wzrotyB1.js"></script>
+  <script src="js/data/wzrotyB2.js"></script>
+  <script src="js/data/wzrotyC1.js"></script>
+
+  <!-- Główna logika aplikacji -->
+  <script src="js/app.js"></script>
+</body>
+</html>

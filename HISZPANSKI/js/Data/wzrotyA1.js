@@ -1,0 +1,21 @@
+window.phrasesA1 = [
+  { es: "¿Cómo estás?", pl: "Jak się masz?" },
+  { es: "Estoy bien, gracias.", pl: "Mam się dobrze, dziękuję." },
+  { es: "¿Cómo te llamas?", pl: "Jak masz na imię?" },
+  { es: "Me llamo Ana.", pl: "Nazywam się Ana." },
+  { es: "Mucho gusto.", pl: "Miło mi." },
+  { es: "¿De dónde eres?", pl: "Skąd jesteś?" },
+  { es: "Soy de Polonia.", pl: "Jestem z Polski." },
+  { es: "¿Hablas español?", pl: "Czy mówisz po hiszpańsku?" },
+  { es: "Hablo un poco.", pl: "Mówię trochę." },
+  { es: "No entiendo.", pl: "Nie rozumiem." },
+  { es: "¿Puedes repetir?", pl: "Możesz powtórzyć?" },
+  { es: "Por favor, más despacio.", pl: "Proszę wolniej." },
+  { es: "¿Dónde está el baño?", pl: "Gdzie jest toaleta?" },
+  { es: "Quiero un café.", pl: "Chcę kawę." },
+  { es: "La cuenta, por favor.", pl: "Rachunek poproszę." },
+  { es: "¿Cuánto cuesta?", pl: "Ile to kosztuje?" },
+  { es: "¡Buenos días!", pl: "Dzień dobry! (rano)" },
+  { es: "¡Buenas tardes!", pl: "Dzień dobry! (po południu)" },
+  { es: "¡Buenas noches!", pl: "Dobry wieczór / Dobranoc!" }
+];
